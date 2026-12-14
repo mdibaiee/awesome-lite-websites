@@ -65,6 +65,7 @@ Add a website by reading [CONTRIBUTING.md](CONTRIBUTING.md)
 - [AppAgg](https://appagg.com/) - APPlication AGGregator
 - [Youtube Trends](https://ytrends.xyz/) - Youtube Trending Videos
 - [JSON Lint](https://jsonlint.live/) - JSON Formatter and Validator
+- [Sablet](https://sablet.xn--udsye.art/) - Zero-framework, lightweight anonymous reading room curated by a silent black cat, with no sign-in or trackers.
 
 ## License
 
