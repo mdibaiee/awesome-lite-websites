@@ -13,6 +13,7 @@ Add a website by reading [CONTRIBUTING.md](CONTRIBUTING.md)
 * [News](#news)
 * [Social](#social)
 * [Other](#other)
+- [JSONFormatter.dev](https://jsonformatter.dev/) - Lightweight browser-based JSON formatter and validator.
 
 ## News
 
